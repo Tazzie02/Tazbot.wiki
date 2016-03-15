@@ -1,17 +1,17 @@
 ### [Home](https://github.com/Tazzie02/Tazbot/wiki/)###
 
 ### Moderator  ###
-[[Moderator Commands]]
+* [[Moderator Commands]]
 
 ### Informative ###
-[[Informative Commands]]
+* [[Informative Commands]]
 
 ### Search ###
-[[Search Commands]]
+* [[Search Commands]]
 
 ### Fun ###
-[[Fun Commands]]
+* [[Fun Commands]]
 
-[Secret Hitler] (https://github.com/Tazzie02/Tazbot/wiki/Secret-Hitler/)
+   * [Secret Hitler] (https://github.com/Tazzie02/Tazbot/wiki/Secret-Hitler/)
 
-[Civ Draft](https://github.com/Tazzie02/Tazbot/wiki/Civ-Draft/)
+   * [Civ Draft](https://github.com/Tazzie02/Tazbot/wiki/Civ-Draft/)
