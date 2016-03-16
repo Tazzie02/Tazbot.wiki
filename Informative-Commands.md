@@ -4,12 +4,12 @@ Blah
 
 ## About
 
-# Avatar
+## Avatar
 
-# Channel Info
+## Channel Info
 
-# User Info
+## User Info
 
-# Guild Info
+## Guild Info
 
-# Usage
+## Usage
