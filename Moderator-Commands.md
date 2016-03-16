@@ -4,14 +4,12 @@ Introduction blah blah
 
 
 
-# Prefix 
+## Prefix 
 
+## Purge 
 
+## Ping 
 
-# Purge 
+## Roll
 
-# Ping 
-
-# Roll
-
-# Cry
+## Cry
