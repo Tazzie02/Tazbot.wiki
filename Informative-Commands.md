@@ -6,10 +6,10 @@ Blah
 
 # Avatar
 
-# ChannelInfo
+# Channel Info
 
-# UserInfo
+# User Info
 
-# GuildInfo
+# Guild Info
 
 # Usage
