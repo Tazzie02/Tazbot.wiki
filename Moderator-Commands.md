@@ -19,6 +19,6 @@ Users may type the following to initiate the roll command:
 
      "!roll <min> <max> - Return a random number from <min> to <max>"
 
-     "Example: !roll 1 10";
+     "Example: !roll 1 10"
 
 ## Cry
