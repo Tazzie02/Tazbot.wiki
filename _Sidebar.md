@@ -1,5 +1,7 @@
 ### [Home](https://github.com/Tazzie02/Tazbot/wiki/)###
 
+### [[Quick Start Commands]]
+
 ### Moderator  ###
 * [[Moderator Commands]]
 
